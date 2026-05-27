@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Robotics Engineering student passionate about Artificial Intelligence, automation, robotics, and modern technologies. I enjoy building creative projects, learning new digital skills, and developing practical solutions to real-world problems. I have also worked on robotics-based projects, including a robotic arm project, along with interests in website development and smart systems. My goal is to build innovative technology solutions and grow my career in AI and robotics.
+I am a Robotics Engineering student passionate about Artificial Intelligence, automation, robotics, and modern technologies. I enjoy building creative projects, learning new digital skills, and developing practical solutions to real-world problems. I have also worked on robotics-based projects, including a robotic arm project, along with interests in website development and smart systems. My goal is to build innovative technology solutions and grow my career in AI and robotics
 
 
 ## 🌐 Socials:
